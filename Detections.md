@@ -18,9 +18,6 @@ Detections:
 
 Detections: 
 * MQE0005: General processing exception
-# HL7
-
-Location: HL7
 # Message Header
 
 Location: MSH
@@ -103,30 +100,6 @@ Detections:
 HL7 Field: MSH-22
 Detections: 
 * MQE0556: Message Header sending responsible organization is missing
-# HL7 NK1
-
-Location: NK1
-# HL7 OBX
-
-Location: OBX
-# HL7 ORC
-
-Location: ORC
-# HL7 PD1
-
-Location: PD1
-# HL7 PID
-
-Location: PID
-# HL7 PV1
-
-Location: PV1
-# HL7 RXA
-
-Location: RXA
-# HL7 RXR
-
-Location: RXR
 # Next-of-kin
 
 Location: NK1
